@@ -116,3 +116,13 @@
 ## Public deployment and auth check
 - Netlify now returns HTTP 200 to guests. Fresh desktop and mobile Chromium sessions showed TOEFL and the hosted email sign-in, registration and password reset controls. Supabase Auth reported email confirmation enabled and GitHub enabled. Its public OAuth endpoint returned a GitHub redirect with the expected callback. Anonymous database access remained denied.
 - The live GitHub button was missing even though the provider was enabled. Added its non-secret switch to the Netlify production build and verified the build with 27 passing tests. Live email delivery, the completed GitHub return and dual-device sync remain unverified.
+- Published `c95550e` to the migration branch. A fresh public Chromium session showed the GitHub button and followed it to GitHub. No account authorization was completed. The mobile service worker was still precaching during the first observation; an offline reload remains unverified.
+- The owner reported seeing Sync now on the hosted UI. The control requires an active Supabase session. The sign-in provider and actual synchronized records have not yet been verified, and SMTP receipt requires a separate email/password flow.
+- For the reported zero-message attempt, the owner's Supabase screenshots show HTTP 200 with `user_repeated_signup` and `provider=email` on an existing iCloud identity. That explains the generic registration response for that attempt and does not verify SMTP delivery for a fresh signup or reset.
+- With owner authorization, an existing-account reset test was attempted. The public site timed out before form submission, and the single direct recovery request timed out without an HTTP response. Do not infer a successful send or automatically retry an ambiguous request.
+- The owner supplied a production `POST /recover` log at 20:30:03 China time with HTTP 200 and `user_recovery_requested`. This confirms an existing account's recovery handler completed successfully, but not which mail transport handled it or whether it reached the mailbox. The separate client timeout was not correlated by request ID. Verify saved custom SMTP settings and unfiltered Brevo events around that timestamp.
+
+## Library and Study usability
+- Library definitions wrap at full length in the word list and batch selection. Study can show the previous word in the active session, including after the queue ends, while preserving the current answer and review records.
+- Production build and 27 tests passed. Local Chromium at 390px and 1280px verified full definitions, batch selection, previous-word navigation, answer restoration, and one review event.
+- Owner confirmed successful production GitHub sign-in. Email delivery remains a separate issue.

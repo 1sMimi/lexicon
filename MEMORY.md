@@ -32,3 +32,5 @@
 - The owner wants a permanent replacement website. Temporary hosting is not an acceptable deliverable. The new hosted Supabase project passed anonymous-denial checks; live mail and authenticated two-device sync still require verification.
 - The replacement at `https://lexicon-bbu5.netlify.app/` is now publicly accessible. Guest checks confirmed the TOEFL default and Supabase email controls. Existing learning records still require authenticated access.
 - The current wordbook defaults to TOEFL. An existing explicit wordbook selection takes precedence.
+- Production Netlify enables the staged GitHub button in `netlify.toml`. The public button reached GitHub sign-in; authenticated return and replication remain to be checked.
+- The owner confirmed successful GitHub sign-in on the Netlify/Supabase site. Study's previous-word view is for reference within the current session and never creates a second review event.
