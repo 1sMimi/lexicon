@@ -34,3 +34,4 @@
 - The current wordbook defaults to TOEFL. An existing explicit wordbook selection takes precedence.
 - Production Netlify enables the staged GitHub button in `netlify.toml`. The public button reached GitHub sign-in; authenticated return and replication remain to be checked.
 - The owner confirmed successful GitHub sign-in on the Netlify/Supabase site. Study's previous-word view is for reference within the current session and never creates a second review event.
+- The previous-word view supports undoing a manual Mastered decision within the current Study session. Preserve the prior status and normal review history.
