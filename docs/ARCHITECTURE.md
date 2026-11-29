@@ -25,3 +25,5 @@ Firebase Auth owns login and UID. The existing SyncProvider contract remains the
 Study keeps the previous displayed word within the current session. Its reference view preserves the active question and records no review event. Verify that returning from the reference view restores a typed answer and that the last word remains accessible after the queue ends. Library rows preserve dictionary line breaks and grow with the definition in both selection modes.
 
 A manual mastery decision in Study can be undone from the previous-word view during the same session. Restore the prior status through the shared word-state write path and remove that word from the session's completed list. The undo does not change FSRS cards or review logs.
+
+Netlify serves a script policy that allows the app's own code, WebAssembly, and local or blob-backed workers. Inline scripts are blocked, including the injected Netlify badge, which can cover mobile navigation. Validate the public page and navigation after deployment.

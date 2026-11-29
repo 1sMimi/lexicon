@@ -128,3 +128,4 @@
 - Owner confirmed successful production GitHub sign-in. Email delivery remains a separate issue.
 - Study's previous-word view can now undo an accidental manual mastery mark. Chromium at 390px and 1280px verified restoration of the prior status, bookmark and queue, without additional FSRS writes.
 - Added path-based SVG, 192px and 512px install icons, and a 180px Apple touch icon. Verified their production paths and precaching. The build and all 27 tests passed.
+- Added Netlify's documented script-policy approach to block the badge that overlapped mobile navigation. Production build and 27 tests passed. Chromium with an iPhone viewport verified inline script blocking, Insights and Reader navigation, and service worker registration.

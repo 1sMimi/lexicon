@@ -7,3 +7,8 @@ NODE_VERSION = "24"
 
 [context.production.environment]
 VITE_SUPABASE_GITHUB_ENABLED = "true"
+
+[[headers]]
+for = "/*"
+[headers.values]
+Content-Security-Policy = "script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:"
