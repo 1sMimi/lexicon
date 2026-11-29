@@ -35,12 +35,14 @@ export default function MeaningSelection({word, onMessage}: {word: Word; onMessa
     onPointerUp={event=>{const current=gesture.current;if(!current||event.pointerId!==current.pointer)return;clearTimeout(current.timer);gesture.current=null;if(current.active)persist(current.draft);}}
     onPointerCancel={()=>{if(gesture.current)clearTimeout(gesture.current.timer);gesture.current=null;setPreview(null);}}>
     <div className="row meaning-items" lang={word.translation?'zh':'en'}>
-    {items.map(item=><button type="button" key={item.id} className="meaning-chip" data-meaning-id={item.id} aria-pressed={hidden.has(item.id)}
+    {items.map(item=><button type="button" key={item.id} className="meaning-chip" data-meaning-id={item.id} aria-pressed={hidden.has(item.id)} aria-label={`Exclude ${[item.prefix, item.text].filter(Boolean).join(' ')} from study`}
       onContextMenu={event=>event.preventDefault()}
       onPointerDown={event=>{if(event.button!==0)return;suppressClick.current=false;const target=event.currentTarget;const pointer=event.pointerId;target.setPointerCapture(pointer);gesture.current={pointer,active:false,startX:event.clientX,startY:event.clientY,exclude:!hidden.has(item.id),draft:new Set(hidden),timer:setTimeout(()=>{if(!gesture.current)return;gesture.current.active=true;suppressClick.current=true;applyGesture(item.id);},420)};}}
       onClick={event=>{if(suppressClick.current){suppressClick.current=false;return;}if(event.detail>1)return;toggle(item.id);}}>
-      {item.prefix && <small>{item.prefix}</small>} {item.text}</button>)}
+      <span className="meaning-text">{item.prefix && <small>{item.prefix}</small>} {item.text}</span>
+      <span className="meaning-action" lang="en" aria-hidden="true">{hidden.has(item.id) ? 'Restore' : 'Exclude'}</span>
+    </button>)}
     </div>
-    <p className="muted">Tap a meaning to exclude or restore it. Hold and drag to change several.</p>
+    <p className="muted">Tap Exclude or Restore. Hold and drag across several meanings to change them together.</p>
   </section>;
 }

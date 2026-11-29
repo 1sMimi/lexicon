@@ -10,5 +10,7 @@ h1 em{font-weight:var(--heading-weight)}
 .reader-text,.reading-text{font-weight:var(--reading-weight)}
 button,.button{font-weight:var(--button-weight)}
 .meaning-selection{margin:1.25rem 0}
-.meaning-chip{font-family:var(--chinese);font-size:1.08rem;touch-action:none;user-select:none;-webkit-user-select:none}
-.meaning-chip[aria-pressed=true]{text-decoration:line-through;color:var(--muted)}
+.meaning-chip{display:inline-flex;align-items:baseline;gap:8px;text-align:left;min-height:44px;max-width:100%;font-family:var(--chinese);font-size:1.08rem;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.meaning-text{overflow-wrap:anywhere}
+.meaning-action{color:var(--muted);font:600 12px var(--sans)}
+.meaning-chip[aria-pressed=true] .meaning-text{text-decoration:line-through;color:var(--muted)}
