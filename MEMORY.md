@@ -37,3 +37,4 @@
 - The previous-word view supports undoing a manual Mastered decision within the current Study session. Preserve the prior status and normal review history.
 - The Netlify-injected branding badge overlapped the iPhone bottom navigation. Use Netlify's documented script-policy behavior and check navigation and service worker registration after changes to that policy.
 - Review exclusions are toggled in the dictionary detail using the visible Exclude/Restore action. Keep the visible status in addition to the strike-through so it cannot be confused with native text selection.
+- The owner reported native iPhone text selection with the earlier gesture. Use the separate dot and restore buttons in Study recognition and dictionary details.

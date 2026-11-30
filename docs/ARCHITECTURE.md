@@ -27,3 +27,5 @@ Study keeps the previous displayed word within the current session. Its referenc
 A manual mastery decision in Study can be undone from the previous-word view during the same session. Restore the prior status through the shared word-state write path and remove that word from the session's completed list. The undo does not change FSRS cards or review logs.
 
 Netlify serves a script policy that allows the app's own code, WebAssembly, and local or blob-backed workers. Inline scripts are blocked, including the injected Netlify badge, which can cover mobile navigation. Validate the public page and navigation after deployment.
+
+Dictionary details and the new-word recognition card share the meaning selector. A separate tap target before each gloss toggles its exclusion. The saved selection flows into the existing spelling and review prompts, and the final retained gloss cannot be excluded.
