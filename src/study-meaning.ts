@@ -28,9 +28,11 @@ export function excludedMeanings(value: unknown): Set<string> {
   } catch { return new Set(); }
 }
 
-export function changeMeaningSelection(items: MeaningItem[], hidden: Set<string>, id: string, exclude: boolean): Set<string> | null {
+export function changeMeaningSelection(items: MeaningItem[], hidden: Set<string>, ids: readonly string[], exclude: boolean): Set<string> | null {
   const next = new Set(hidden);
-  if (exclude) next.add(id); else next.delete(id);
+  for (const id of ids) {
+    if (exclude) next.add(id); else next.delete(id);
+  }
   return items.some(item=>!next.has(item.id)) ? next : null;
 }
 

@@ -11,7 +11,10 @@ h1 em{font-weight:var(--heading-weight)}
 button,.button{font-weight:var(--button-weight)}
 .meaning-selection{margin:1.25rem 0}
 .meaning-items{list-style:none;margin:0;padding:0}
-.meaning-item{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:10px;margin:5px 0}
-.meaning-toggle{width:44px;height:44px;padding:0;font-size:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.meaning-item{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:4px}
+.meaning-toggle{width:44px;height:44px;padding:0;border:0;background:transparent;font-size:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .meaning-text{font-family:var(--chinese);font-size:1.08rem;overflow-wrap:anywhere}
-.meaning-text.excluded{text-decoration:line-through;color:var(--muted)}
+.meaning-summary{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.meaning-expand{font-size:18px}
+.meaning-details{margin-left:24px}
+.meaning-selection .excluded{text-decoration:line-through;color:var(--muted)}
