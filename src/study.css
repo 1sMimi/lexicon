@@ -2,3 +2,4 @@
 .meaning-options{display:grid;gap:10px;margin:25px 0}.meaning-options button{justify-content:flex-start;text-align:left;line-height:1.6;padding:18px}
 .selectable-word{grid-template-columns:auto 1fr 2fr auto;align-items:center}
 @media (max-width:650px){.selectable-word{grid-template-columns:auto 1fr auto}.selectable-word .definition{grid-column:2/-1;grid-row:2}.selectable-word>.muted{grid-column:3;grid-row:1}}
+.study-note-editor{margin:16px 0}

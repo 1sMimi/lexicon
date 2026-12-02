@@ -29,3 +29,5 @@ A manual mastery decision in Study can be undone from the previous-word view dur
 Netlify serves a script policy that allows the app's own code, WebAssembly, and local or blob-backed workers. Inline scripts are blocked, including the injected Netlify badge, which can cover mobile navigation. Validate the public page and navigation after deployment.
 
 Dictionary details and the new-word recognition card share the meaning selector. A separate tap target before each gloss toggles its exclusion. The saved selection flows into the existing spelling and review prompts, and the final retained gloss cannot be excluded.
+
+Study routes resolve to a per-wordbook learning queue or a separate due-review queue. A bare Study route resumes the last opened queue. The draft preserves the current introduction, shuffle order and reinforcement card on the device. Shuffling applies only to new words, after the current card. Inline notes use the existing per-word notes table and sync path. Reinforcement uses dictionary pronunciation and forms, plus sentences already saved from the reader when available.

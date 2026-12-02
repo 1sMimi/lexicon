@@ -40,3 +40,5 @@
 - The owner reported native iPhone text selection with the earlier gesture. Use the separate dot and restore buttons in Study recognition and dictionary details.
 - Library cards count Mastered words over total members. The default list hides Mastered words, and the explicit Mastered filter shows them. Keep the visibility filter separate from unfiltered exports.
 - Group selectable glosses by the dictionary part-of-speech label. Use a transparent dot for group exclusion and double-tap or a chevron for individual controls. Keep saved exclusions attached to the original gloss IDs.
+- Bare Study resumes the last active queue on this device. Explicit Today and Library entries keep their queue scope. Study shuffles upcoming new words with a stable per-queue seed, and the reinforcement card persists until Continue.
+- Inline Study notes reuse the shared note and sync path. Reinforcement uses existing pronunciation, word forms and saved reader excerpts, with a dictionary link for more examples.
